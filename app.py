@@ -4,7 +4,7 @@ from http.server import HTTPServer, BaseHTTPRequestHandler
 
 ADMIN_PASS = "548513"
 DATA_FILE = "evening_2d.json"
-TIMES = ("6:00 PM", "8:00 PM")
+TIMES = ("5:00 PM", "8:00 PM")
 MM_TZ = timezone(timedelta(hours=6, minutes=30))
 
 def today_str(): return datetime.now(MM_TZ).strftime("%Y/%m/%d")
